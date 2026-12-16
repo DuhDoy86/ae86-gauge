@@ -5,6 +5,10 @@ A custom ESP32 gauge for my 1985 Toyota Corolla GT-S (AE86). It reads coolant te
 ![The gauge running in my AE86](images/gauge-in-car.jpg)
 *The gauge running in the car during installation.*
 
+https://github.com/user-attachments/assets/f0b35996-68c7-4380-aa4c-275ad9573e46
+
+*The gauge live on the dash.*
+
 > **About the source code:** this gauge is being developed toward a product, so its firmware and PCB files are kept private. I am happy to walk through the design in an interview.
 
 ## What I built
