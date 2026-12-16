@@ -2,8 +2,8 @@
 
 A custom ESP32 gauge for my 1985 Toyota Corolla GT-S (AE86). It reads coolant temperature, oil temperature, oil pressure and battery voltage, and shows them on a retro-style LCD.
 
-![The gauge running in my AE86](images/gauge-in-car.jpg)
-*The gauge running in the car during installation.*
+![Final V1 gauge on the dash while driving](images/gauge-v1-final.jpg)
+*Final V1: mounted in the dash on the road, reading 172 °F (77.8 °C) oil temperature.*
 
 https://github.com/user-attachments/assets/f0b35996-68c7-4380-aa4c-275ad9573e46
 
@@ -27,6 +27,8 @@ https://github.com/user-attachments/assets/f0b35996-68c7-4380-aa4c-275ad9573e46
 | My PCB layout in KiCad's 3D viewer | The fabricated board, before assembly |
 | ![Assembled board in its enclosure](images/pcb-assembled-enclosure.jpg) | ![Calibration bench](images/calibration-bench.jpg) |
 | Assembled board in its 3D-printed enclosure, with the buck converter and sensor connectors (my earlier perfboard prototype is behind it) | Calibration bench: temperature sender in a water bath, wired to an ESP32 on a breadboard |
+| ![Gauge during installation](images/gauge-in-car.jpg) | |
+| Testing in the car during installation, before the dash mount | |
 
 ## Hardware
 
