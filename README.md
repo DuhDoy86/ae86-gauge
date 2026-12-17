@@ -17,7 +17,7 @@ https://github.com/user-attachments/assets/f0b35996-68c7-4380-aa4c-275ad9573e46
 - **Analog front end** that brings automotive signals into the 3.3 V range of a 16-bit ADS1115 ADC (I2C).
 - **Calibration** of both temperature senders against water-bath and bench measurements.
 - **Bench testing and debugging** of the board and the wiring harness.
-- **Firmware** for the ESP32, developed with AI-assisted coding using ChatGPT.
+- **Firmware** for the ESP32, written from my requirements.
 
 ## Build photos
 
@@ -59,7 +59,7 @@ The temperature senders are NTC thermistors: their resistance falls as they heat
 ![Gauge display design preview](images/gauge_design_preview.png)
 *Oil-temperature screen design.*
 
-An Arduino sketch built with the ESP32 Arduino core and the Adafruit GFX and ILI9341 libraries. It was written with ChatGPT from my requirements, and I tested it on the hardware. Features:
+An Arduino sketch built with the ESP32 Arduino core and the Adafruit GFX and ILI9341 libraries. I tested it on the hardware. Features:
 
 - Samples all four ADC channels without blocking, checks each I2C transfer, and shows fault, stale and out-of-range states instead of wrong numbers.
 - Retro oil-temperature gauge screen; other screens include coolant, pressure, a combined view and animated idle themes.
